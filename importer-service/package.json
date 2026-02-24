@@ -1,0 +1,20 @@
+{
+  "name": "quizlet-importer-service",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "selenium-webdriver": "^4.26.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "chromedriver": "^133.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
